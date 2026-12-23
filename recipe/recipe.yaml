@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: json-schema-for-humans
-  version: 1.5.1
+  version: "2.1.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/json_schema_for_humans-${{ version }}.tar.gz
-  sha256: a43023f6c1b99f8e75126cc824c22992d8f55e941060aa3fddfc7c38de3cb973
+  sha256: e09176c83d311b300584b6ac04ebf2f16daf756e0e3f0692fddd1c95e261fbc2
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
   python:
